@@ -1,0 +1,20 @@
+Computer network is a collection of interconnected devices that communicate with each other to exchange data and resources. It enables efficient communication and supports services like email, file sharing, and internet access.
+
+Nodes are physical devices such as computers, mobiles, or printers.
+Routers and switches control the flow of information.
+Transmission media carry data from one device to another.
+Wired media includes Ethernet and optical fiber cables.
+network
+Basic of Computer Networks
+Working
+Computer network operates by enabling devices to communicate and exchange data using a shared communication system. Each device in the network follows predefined rules to ensure that data is transmitted accurately, efficiently, and securely.
+
+frame_25
+Working Structure
+A network consists of nodes such as computers, servers, routers, and switches that send or receive data.
+These nodes are connected through links, which may be wired (cables, optical fiber) or wireless (Wi-Fi, radio signals).
+When data is sent, it is broken into small packets and transmitted across the network.
+Protocols define how data packets are formatted, transmitted, received, and acknowledged.
+Each device is identified by a unique IP address, which ensures data reaches the correct destination.
+Network devices like switches and routers forward data packets along the best available path.
+Security mechanisms, such as firewalls, monitor traffic and allow or block data based on security rules.
